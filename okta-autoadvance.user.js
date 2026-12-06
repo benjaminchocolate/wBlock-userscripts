@@ -1,5 +1,6 @@
 // ==UserScript==
 // @name         Okta Autoadvance
+// @description  Moves through Okta sign-in for you: Next, AutoFill password submit, passkey Verify.
 // @match        https://login.wsu.edu/*
 // @match        https://*.okta.com/*
 // @match        https://*.okta-emea.com/*
