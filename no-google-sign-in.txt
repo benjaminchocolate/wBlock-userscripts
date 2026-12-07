@@ -1,2 +1,3 @@
 ! Title: No Google Sign In
+! Description: Blocks Google's sign in script on other sites, so the "Sign in with Google" popup and buttons never load.
 ||accounts.google.com/gsi/$third-party
