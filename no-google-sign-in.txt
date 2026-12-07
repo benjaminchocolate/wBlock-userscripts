@@ -1,0 +1,2 @@
+! Title: No Google Sign In
+||accounts.google.com/gsi/$third-party
