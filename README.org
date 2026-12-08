@@ -1,6 +1,6 @@
 #+TITLE: wBlock Userscripts
 
-wBlock userscripts for my personal use.
+wBlock filter lists and userscripts for my personal use.
 
 * Filters
 
@@ -18,7 +18,9 @@ Okta Autoadvance:
 https://raw.githubusercontent.com/benjaminchocolate/wBlock-userscripts/main/okta-autoadvance.user.js
 #+end_example
 
-* Third-party scripts
+* Third-party
+
+** Userscripts
 
 AdsBypasser:
 
