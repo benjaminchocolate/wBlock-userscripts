@@ -2,6 +2,22 @@
 
 wBlock userscripts for my personal use.
 
+* Filters
+
+No Google Sign In:
+
+#+begin_example
+https://raw.githubusercontent.com/benjaminchocolate/wBlock-userscripts/main/no-google-sign-in.txt
+#+end_example
+
+* Userscripts
+
+Okta Autoadvance:
+
+#+begin_example
+https://raw.githubusercontent.com/benjaminchocolate/wBlock-userscripts/main/okta-autoadvance.user.js
+#+end_example
+
 * Third-party scripts
 
 AdsBypasser:
