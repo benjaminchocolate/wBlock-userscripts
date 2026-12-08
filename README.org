@@ -1,3 +1,7 @@
 #+TITLE: wBlock Userscripts
 
 wBlock userscripts for my personal use.
+
+* Third-party scripts
+
+- AdsBypasser: https://adsbypasser.github.io/releases/adsbypasser.full.user.js
